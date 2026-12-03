@@ -69,7 +69,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 </header>
 <main><div class="wrap" id="list"></div></main>
 <script>
-const DATA = {"projets": [{"id": "japon-retour-2027", "nom": "Retour du Japon", "actif": true, "type": "aller", "origine": {"code": "TYO", "nom": "Tokyo", "aeroports": "HND,NRT"}, "destination": {"code": "PAR", "nom": "Paris", "aeroports": "CDG,ORY"}, "resume": "Aller simple · 28 janv. 2027 (± 1 j) · 1 adulte · économique · 21 h max", "date_aller": "2027-01-28", "date_retour": "", "duree_max_h": 21, "passagers": 1, "passagers_txt": "1 adulte", "meilleur": {"prix": 575, "prix_total": 575, "compagnie": "Air China", "date": "2027-01-29", "duree": 1080, "escales": 1, "via": "PEK"}, "releve": "02/12/2026 09:00 (PC)", "nb_ok": 99}], "gestion": false};
+const DATA = {"projets": [{"id": "japon-retour-2027", "nom": "Retour du Japon", "actif": true, "type": "aller", "origine": {"code": "TYO", "nom": "Tokyo", "aeroports": "HND,NRT"}, "destination": {"code": "PAR", "nom": "Paris", "aeroports": "CDG,ORY"}, "resume": "Aller simple · 28 janv. 2027 (± 1 j) · 1 adulte · économique · 21 h max", "date_aller": "2027-01-28", "date_retour": "", "duree_max_h": 21, "passagers": 1, "passagers_txt": "1 adulte", "meilleur": {"prix": 559, "prix_total": 559, "compagnie": "China Eastern", "date": "2027-01-28", "duree": 1065, "escales": 1, "via": "PVG"}, "releve": "03/12/2026 09:00 (PC)", "nb_ok": 96}], "gestion": false};
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const eur = n => Math.round(n).toLocaleString("fr-FR") + " €";
 const dur = m => `${Math.floor(m/60)} h ${String(m%60).padStart(2,"0")}`;
